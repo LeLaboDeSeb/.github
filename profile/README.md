@@ -4,7 +4,7 @@ Une carte ESP32, un écran, deux capteurs, soixante LED, et neuf montages à fai
 
 - **[Les fiches](https://lelabodeseb.github.io)** : une page par montage, avec le schéma, le programme et l'aide.
 - **[Les programmes](https://github.com/LeLaboDeSeb/lelabodeseb.github.io/tree/main/programmes)** : à ouvrir dans Arduino IDE, commentés en français.
-- **[Première fois ?](https://lelabodeseb.github.io/00)** Tout ce qu'il faut installer, une fois pour toutes.
+- **[Première fois ?](https://lelabodeseb.github.io/00)** Tout ce qu'il faut installer, une fois pour toutes.
 
 <table>
   <tr>
